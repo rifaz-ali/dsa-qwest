@@ -1,0 +1,22 @@
+# Canonical Redirect (www -> non-www)
+https://www.snowdaycalculatortool.com/* https://snowdaycalculatortool.com/:splat 301!
+
+# Redirect /index.html to /
+/index.html / 301!
+
+# State Snow Day Calculator pages (clean URLs)
+/snow-day-calculator-new-york /snow-day-calculator-new-york.html 200
+/snow-day-calculator-massachusetts /snow-day-calculator-massachusetts.html 200
+/snow-day-calculator-illinois /snow-day-calculator-illinois.html 200
+/snow-day-calculator-pennsylvania /snow-day-calculator-pennsylvania.html 200
+/snow-day-calculator-ohio /snow-day-calculator-ohio.html 200
+/snow-day-calculator-michigan /snow-day-calculator-michigan.html 200
+/snow-day-calculator-minnesota /snow-day-calculator-minnesota.html 200
+/snow-day-calculator-wisconsin /snow-day-calculator-wisconsin.html 200
+/snow-day-calculator-new-jersey /snow-day-calculator-new-jersey.html 200
+/snow-day-calculator-connecticut /snow-day-calculator-connecticut.html 200
+/snow-day-calculator-colorado /snow-day-calculator-colorado.html 200
+/snow-day-calculator-maine /snow-day-calculator-maine.html 200
+
+# Default 404 handler
+/* /404.html 404
